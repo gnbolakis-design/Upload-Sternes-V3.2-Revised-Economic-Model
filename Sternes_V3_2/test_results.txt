@@ -1,0 +1,26 @@
+test_annual_maintenance_and_lifecycle (test_v3.V3Test.test_annual_maintenance_and_lifecycle) ... ok
+test_balance_all_strategies (test_v3.V3Test.test_balance_all_strategies) ... ok
+test_buffer (test_v3.V3Test.test_buffer) ... ok
+test_cheapest_eligible_and_buffer (test_v3.V3Test.test_cheapest_eligible_and_buffer) ... ok
+test_cost_categories (test_v3.V3Test.test_cost_categories) ... ok
+test_discount_zero (test_v3.V3Test.test_discount_zero) ... ok
+test_duplicate_addon (test_v3.V3Test.test_duplicate_addon) ... ok
+test_existing (test_v3.V3Test.test_existing) ... ok
+test_existing_device (test_v3.V3Test.test_existing_device) ... ok
+test_existing_pipe_scope (test_v3.V3Test.test_existing_pipe_scope) ... ok
+test_history (test_v3.V3Test.test_history) ... ok
+test_labor (test_v3.V3Test.test_labor) ... ok
+test_minimal_irrigation (test_v3.V3Test.test_minimal_irrigation) ... ok
+test_no_refill (test_v3.V3Test.test_no_refill) ... ok
+test_people_flow (test_v3.V3Test.test_people_flow) ... ok
+test_quality_problem_mapping (test_v3.V3Test.test_quality_problem_mapping) ... ok
+test_quote_capacity (test_v3.V3Test.test_quote_capacity) ... ok
+test_reference_curve (test_v3.V3Test.test_reference_curve) ... ok
+test_sweep (test_v3.V3Test.test_sweep) ... ok
+test_water_safety_warning (test_v3.V3Test.test_water_safety_warning) ... ok
+test_zero_rain (test_v3.V3Test.test_zero_rain) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.463s
+
+OK

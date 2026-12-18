@@ -1,0 +1,5 @@
+﻿tank_m3,assumed_type,reference_capex_2011,model_capex_2026,capex_difference_pct,reference_maintenance_eur_year,model_maintenance_eur_year,maintenance_difference_pct,model_electricity_eur_year,model_total_opex_eur_year,reference_total_opex_eur_year,rainfall,model_rain_used_m3_year
+5,plastic_below,5022,4744.09,-5.53,50,76.1,52.19,1.7,77.79,not reported,synthetic assumption 612.5 mm; no historical series,44.22
+5,concrete_precast,5022,3794.09,-24.45,50,76.1,52.19,1.7,77.79,not reported,synthetic assumption 612.5 mm; no historical series,44.22
+10,plastic_below,6616,5994.09,-9.4,50,96.1,92.19,1.81,97.9,not reported,synthetic assumption 612.5 mm; no historical series,47.09
+10,concrete_precast,6616,4594.09,-30.56,50,96.1,92.19,1.81,97.9,not reported,synthetic assumption 612.5 mm; no historical series,47.09

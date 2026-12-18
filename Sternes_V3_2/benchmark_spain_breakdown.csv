@@ -1,0 +1,21 @@
+﻿tank_m3,assumed_type,category,reference_eur_2011,model_eur_2026,scope
+5,plastic_below,tank,2872,2050.0,Only total CAPEX comparable; published labor allocation unknown
+5,plastic_below,installation,700,700.0,Only total CAPEX comparable; published labor allocation unknown
+5,plastic_below,pump hardware,750,894.04,Only total CAPEX comparable; published labor allocation unknown
+5,plastic_below,filter hardware,400,206,Only total CAPEX comparable; published labor allocation unknown
+5,plastic_below,pipes + all trade labor/electrics,300,894.05,Only total CAPEX comparable; published labor allocation unknown
+5,concrete_precast,tank,2872,1100.0,Only total CAPEX comparable; published labor allocation unknown
+5,concrete_precast,installation,700,700.0,Only total CAPEX comparable; published labor allocation unknown
+5,concrete_precast,pump hardware,750,894.04,Only total CAPEX comparable; published labor allocation unknown
+5,concrete_precast,filter hardware,400,206,Only total CAPEX comparable; published labor allocation unknown
+5,concrete_precast,pipes + all trade labor/electrics,300,894.05,Only total CAPEX comparable; published labor allocation unknown
+10,plastic_below,tank,4466,3000.0,Only total CAPEX comparable; published labor allocation unknown
+10,plastic_below,installation,700,1000.0,Only total CAPEX comparable; published labor allocation unknown
+10,plastic_below,pump hardware,750,894.04,Only total CAPEX comparable; published labor allocation unknown
+10,plastic_below,filter hardware,400,206,Only total CAPEX comparable; published labor allocation unknown
+10,plastic_below,pipes + all trade labor/electrics,300,894.05,Only total CAPEX comparable; published labor allocation unknown
+10,concrete_precast,tank,4466,1600.0,Only total CAPEX comparable; published labor allocation unknown
+10,concrete_precast,installation,700,1000.0,Only total CAPEX comparable; published labor allocation unknown
+10,concrete_precast,pump hardware,750,894.04,Only total CAPEX comparable; published labor allocation unknown
+10,concrete_precast,filter hardware,400,206,Only total CAPEX comparable; published labor allocation unknown
+10,concrete_precast,pipes + all trade labor/electrics,300,894.05,Only total CAPEX comparable; published labor allocation unknown
